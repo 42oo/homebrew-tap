@@ -1,6 +1,6 @@
 cask "dockdart" do
-  version "1.5.0"
-  sha256 "b4756804b484d754d076c20992301631c6136ae9b51faa0894a9da1990890ebf"
+  version "1.6.0"
+  sha256 "633d5235e184ed34144d87f0bb94e144e459bd2a2e098c54d5b5fd5093421cad"
 
   url "https://www.dockdart.com/download/DockDart-#{version}.dmg"
   name "DockDart"
